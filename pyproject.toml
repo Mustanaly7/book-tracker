@@ -1,0 +1,16 @@
+[project]
+name = "book-tracker"
+version = "0.1.0"
+description = "Collects books from books.toscrape.com and reports on their prices"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
